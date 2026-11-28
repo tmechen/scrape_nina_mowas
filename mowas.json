@@ -168,69 +168,67 @@
     }
   },
   {
-    "id": "mow.DE-HE-KS-SE106-20261128-106-000",
+    "id": "mow.DE-NI-STD-SE029-20261128-29-000",
     "version": 8,
-    "startDate": "2026-11-28T09:14:39+01:00",
-    "expiresDate": "2026-11-28T15:14:38+01:00",
+    "startDate": "2026-11-28T17:35:54+01:00",
     "severity": "Severe",
     "urgency": "Immediate",
-    "type": "Cancel",
+    "type": "Alert",
     "i18nTitle": {
-      "de": "Entwarnung: Warnung vor Großbrand (Industrie) - Alsfeld",
-      "en": "Conflagration",
-      "ar": "حريق كبير",
-      "es": "Gran incendio",
-      "fr": "Incendie de grande ampleur",
-      "pl": "Pożar wielkopowierzchniowy",
-      "ru": "Крупный пожар",
-      "tr": "Büyük yangın"
+      "de": "starke Rauchentwicklung durch Großbrand - Osterwald",
+      "en": "Fumes",
+      "ar": "غازات حارقة",
+      "es": "Gases de combustión",
+      "fr": "Gaz de combustion",
+      "pl": "Gazy spalinowe",
+      "ru": "Газообразные продукты горения",
+      "tr": "Yanıcı gazlar"
     },
     "transKeys": {
-      "event": "BBK-EVC-034"
+      "event": "BBK-EVC-010"
     }
   },
   {
-    "id": "mow.DE-BW-HN-W282-20261128-002",
+    "id": "mow.DE-NW-WAF-SE045-20261128-45-000",
     "version": 8,
-    "startDate": "2026-11-28T11:07:06+01:00",
-    "expiresDate": "2026-11-28T17:07:05+01:00",
+    "startDate": "2026-11-28T18:03:22+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Alert",
+    "i18nTitle": {
+      "de": "Rauchentwicklung und Brandgase durch Gebäudebrand - Ostbevern",
+      "en": "Fumes",
+      "ar": "غازات حارقة",
+      "es": "Gases de combustión",
+      "fr": "Gaz de combustion",
+      "pl": "Gazy spalinowe",
+      "ru": "Газообразные продукты горения",
+      "tr": "Yanıcı gazlar"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-010"
+    }
+  },
+  {
+    "id": "mow.DE-RP-KL-SE112-20261128-112-001",
+    "version": 8,
+    "startDate": "2026-11-28T20:48:14+01:00",
+    "expiresDate": "2026-11-29T02:48:14+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Kampfmittelbeseitigung in Heilbronn erfolgreich abgeschlossen - Stadt Heilbronn, nordwestlich vom Stadtteil Frankenbach",
-      "en": "Second World War bomb",
-      "ar": "قنبلة من الحرب العالمية",
-      "es": "Bomba de guerra mundial",
-      "fr": "Bombe de guerre mondiale",
-      "pl": "Bomba z czasów II wojny światowej",
-      "ru": "Снаряд времен Второй мировой войны",
-      "tr": "Dünya savaşı bombası"
+      "de": "Entwarnung: Geruchsbelästigung durch Brand - Rodenbach",
+      "en": "Fumes",
+      "ar": "غازات حارقة",
+      "es": "Gases de combustión",
+      "fr": "Gaz de combustion",
+      "pl": "Gazy spalinowe",
+      "ru": "Газообразные продукты горения",
+      "tr": "Yanıcı gazlar"
     },
     "transKeys": {
-      "event": "BBK-EVC-079"
-    }
-  },
-  {
-    "id": "mow.DE-SH-EH-SE028-20261128-28-001",
-    "version": 8,
-    "startDate": "2026-11-28T13:32:02+01:00",
-    "expiresDate": "2026-11-28T19:32:01+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Feuerwehreinsatz - Bad Segeberg",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
+      "event": "BBK-EVC-010"
     }
   }
 ]
