@@ -21,27 +21,6 @@
     }
   },
   {
-    "id": "mow.DE-BY-R-SE084-20261103-84-000",
-    "version": 8,
-    "startDate": "2026-11-03T17:04:19+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Trinkwasserverschmutzung - Teilen der Gemeinde Rettenbach, sowie Zumhof (Lkr. Regensburg)",
-      "en": "Contaminated drinking water",
-      "ar": "تلوث مياه الشرب",
-      "es": "Contaminación de agua potable",
-      "fr": "Pollution de l'eau potable",
-      "pl": "Zanieczyszczenie wody pitnej",
-      "ru": "Загрязнение питьевой воды",
-      "tr": "İçme suyu kirlenmesi"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-069"
-    }
-  },
-  {
     "id": "mow.DE-BY-N-SE137-20261110-166-000",
     "version": 8,
     "startDate": "2026-11-10T17:12:47+01:00",
@@ -71,27 +50,6 @@
     "type": "Update",
     "i18nTitle": {
       "de": "Trinkwasserverunreinigung - Aktualisierung - Gemeinde Reute und Ortsteil Schupfholz der Gemeinde Vörstetten",
-      "en": "Contaminated drinking water",
-      "ar": "تلوث مياه الشرب",
-      "es": "Contaminación de agua potable",
-      "fr": "Pollution de l'eau potable",
-      "pl": "Zanieczyszczenie wody pitnej",
-      "ru": "Загрязнение питьевой воды",
-      "tr": "İçme suyu kirlenmesi"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-069"
-    }
-  },
-  {
-    "id": "mow.DE-BY-R-SE084-20261118-84-000",
-    "version": 8,
-    "startDate": "2026-11-18T18:23:45+01:00",
-    "severity": "Severe",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Trinkwasserverschmutzung Großraum Roding - Gemeindebereiche Roding,Michelsneukirchen,Falkenstein,Zell,Wald,Rettenbach",
       "en": "Contaminated drinking water",
       "ar": "تلوث مياه الشرب",
       "es": "Contaminación de agua potable",
@@ -168,68 +126,68 @@
     }
   },
   {
-    "id": "mow.DE-BY-R-SE084-20261129-84-000",
+    "id": "mow.DE-HE-KS-SE106-20261130-106-000",
     "version": 8,
-    "startDate": "2026-11-30T00:04:26+01:00",
-    "severity": "Minor",
+    "startDate": "2026-11-30T12:27:41+01:00",
+    "severity": "Severe",
     "urgency": "Immediate",
     "type": "Alert",
     "i18nTitle": {
-      "de": "Starke Rauchentwicklung durch einen Brand - Gemeindegebiet Bad Grönenbach",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
+      "de": "Geruchsbelästigung durch Brand in Hünfelden - Kirberg - Kirberg",
+      "en": "Odour nuisance",
+      "ar": "انزعاج من الروائح الكريهة",
+      "es": "Molestia por malos olores",
+      "fr": "Nuisance olfactive",
+      "pl": "Uciążliwy zapach",
+      "ru": "Неприятные запахи",
+      "tr": "Koku rahatsızlığı"
     },
     "transKeys": {
-      "event": "BBK-EVC-010"
+      "event": "BBK-EVC-030"
     }
   },
   {
-    "id": "mow.DE-NI-LG-W099-20261130-000",
+    "id": "mow.DE-HH-HH-SE033-20261130-33-001",
     "version": 8,
-    "startDate": "2026-11-30T08:49:49+01:00",
-    "expiresDate": "2026-11-30T14:49:48+01:00",
+    "startDate": "2026-11-30T19:40:44+01:00",
+    "expiresDate": "2026-12-01T01:40:43+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Geruchsbelästigung durch das Zellstoffwerk-Arneburg - östliches Landkreisgebiet",
-      "en": "Air pollution",
-      "ar": "تلوث الهواء",
-      "es": "Contaminación atmosférica",
-      "fr": "Pollution atmosphérique",
-      "pl": "Zanieczyszczenie powietrza",
-      "ru": "Загрязнение воздуха",
-      "tr": "Hava kirliliği"
+      "de": "Entwarnung: Aufhebung der Geruchsbelästigung - Hamburg-Billstedt/Horn",
+      "en": "Conflagration",
+      "ar": "حريق كبير",
+      "es": "Gran incendio",
+      "fr": "Incendie de grande ampleur",
+      "pl": "Pożar wielkopowierzchniowy",
+      "ru": "Крупный пожар",
+      "tr": "Büyük yangın"
     },
     "transKeys": {
-      "event": "BBK-EVC-047"
+      "event": "BBK-EVC-034"
     }
   },
   {
-    "id": "mow.DE-NI-GF-W216-20261130-002",
+    "id": "mow.DE-NI-NOM-W210-20261130-002",
     "version": 8,
-    "startDate": "2026-11-30T09:39:29+01:00",
-    "expiresDate": "2026-11-30T15:39:28+01:00",
+    "startDate": "2026-11-30T19:56:45+01:00",
+    "expiresDate": "2026-12-01T01:56:44+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Rauchgasausbreitung in Gamsen - Ortsteile Gamsen und Kästorf, Stadt Gifhorn",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
+      "de": "Entwarnung: Ausfall Stromversorgung im Stadtgebiet - Northeim",
+      "en": "Power outage",
+      "ar": "انقطاع الكهرباء",
+      "es": "Interrupción del suministro eléctrico",
+      "fr": "Coupure de courant",
+      "pl": "Awaria zasilania",
+      "ru": "Отказ системы электроснабжения",
+      "tr": "Elektrik kesintisi"
     },
     "transKeys": {
-      "event": "BBK-EVC-010"
+      "event": "BBK-EVC-063"
     }
   }
 ]
