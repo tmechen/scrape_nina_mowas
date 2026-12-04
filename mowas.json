@@ -126,28 +126,6 @@
     }
   },
   {
-    "id": "mow.DE-SH-EH-SE028-20261204-28-001",
-    "version": 8,
-    "startDate": "2026-12-04T11:49:53+01:00",
-    "expiresDate": "2026-12-04T17:49:53+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Feuerwehreinsatz - Brunsbüttel",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
-    }
-  },
-  {
     "id": "mow.DE-HE-SWA-W096-20261204-000",
     "version": 8,
     "startDate": "2026-12-04T15:21:03+01:00",
@@ -166,6 +144,28 @@
     },
     "transKeys": {
       "event": "BBK-EVC-069"
+    }
+  },
+  {
+    "id": "mow.DE-RP-KO-SE153-20261204-173-001",
+    "version": 8,
+    "startDate": "2026-12-04T23:26:29+01:00",
+    "expiresDate": "2026-12-05T05:26:28+01:00",
+    "severity": "Severe",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Gefahrgutunfall - Geruchsbelästigung und Nebelbildung in Bodennähe. - Worms, Rheindürkheim",
+      "en": "Dangerous goods accident",
+      "ar": "حادث مواد خطرة",
+      "es": "Accidente imputable a mercancías peligrosas",
+      "fr": "Accident impliquant des substances dangereuses",
+      "pl": "Wypadek z materiałami niebezpiecznymi",
+      "ru": "Авария при перевозке опасных грузов",
+      "tr": "Tehlikeli madde kazası"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-029"
     }
   }
 ]
