@@ -105,197 +105,25 @@
     }
   },
   {
-    "id": "mow.DE-HH-HH-SE033-20261203-33-002",
+    "id": "mow.DE-ST-HZ-W050-20261204-001",
     "version": 8,
-    "startDate": "2026-12-03T07:32:59+01:00",
-    "expiresDate": "2026-12-03T13:32:59+01:00",
+    "startDate": "2026-12-04T06:22:38+01:00",
+    "expiresDate": "2026-12-04T12:22:38+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Geruchsbelästigung - Hamburg-Harburg",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
+      "de": "Entwarnung: Brand - Quedlinburg",
+      "en": "Fumes",
+      "ar": "غازات حارقة",
+      "es": "Gases de combustión",
+      "fr": "Gaz de combustion",
+      "pl": "Gazy spalinowe",
+      "ru": "Газообразные продукты горения",
+      "tr": "Yanıcı gazlar"
     },
     "transKeys": {
-      "event": "BBK-EVC-030"
-    }
-  },
-  {
-    "id": "mow.DE-BY-AB-W169-20261203-000",
-    "version": 8,
-    "startDate": "2026-12-03T08:12:03+01:00",
-    "severity": "Extreme",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Fliegerbombe in Hösbach: Evakuierung, Sperrungen auf der A3 und Schulausfall am Do - Hösbach",
-      "en": "Second World War bomb",
-      "ar": "قنبلة من الحرب العالمية",
-      "es": "Bomba de guerra mundial",
-      "fr": "Bombe de guerre mondiale",
-      "pl": "Bomba z czasów II wojny światowej",
-      "ru": "Снаряд времен Второй мировой войны",
-      "tr": "Dünya savaşı bombası"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-079"
-    }
-  },
-  {
-    "id": "mow.DE-NI-STD-SE029-20261203-29-001",
-    "version": 8,
-    "startDate": "2026-12-03T08:49:52+01:00",
-    "expiresDate": "2026-12-03T14:49:52+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Geruchsbelästigung - Hamburg-Harburg, Seevetal und Stelle",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
-    }
-  },
-  {
-    "id": "mow.DE-BW-HD-W086-20261203-000",
-    "version": 8,
-    "startDate": "2026-12-03T11:36:20+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Geruchsbelästigung durch Brandereignis in Heddesheim - Heddesheim",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
-    }
-  },
-  {
-    "id": "mow.DE-NW-LIP-SE041-20261203-41-000",
-    "version": 8,
-    "startDate": "2026-12-03T12:25:24+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Geruchsbelästigung - Voßheide",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
-    }
-  },
-  {
-    "id": "mow.DE-BY-AB-W169-20261203-001",
-    "version": 8,
-    "startDate": "2026-12-03T12:32:25+01:00",
-    "severity": "Severe",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Fliegerbombe im Ortsgebiet von Hösbach aufgefunden – Aktualisierung: ÖPNV und Auto - Landratsamt Aschaffenburg",
-      "en": "Second World War bomb",
-      "ar": "قنبلة من الحرب العالمية",
-      "es": "Bomba de guerra mundial",
-      "fr": "Bombe de guerre mondiale",
-      "pl": "Bomba z czasów II wojny światowej",
-      "ru": "Снаряд времен Второй мировой войны",
-      "tr": "Dünya savaşı bombası"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-079"
-    }
-  },
-  {
-    "id": "mow.DE-RP-LU-SE005-20261203-5-001",
-    "version": 8,
-    "startDate": "2026-12-03T12:34:45+01:00",
-    "expiresDate": "2026-12-03T18:34:45+01:00",
-    "severity": "Severe",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Brand- Rauchentwicklung - Ellerstadt",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
-    }
-  },
-  {
-    "id": "mow.DE-NW-OB-SE055-20261203-55-001",
-    "version": 8,
-    "startDate": "2026-12-03T13:24:27+01:00",
-    "expiresDate": "2026-12-03T19:24:26+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Rauchgase in Oberhausen - Oberhausen",
-      "en": "Risk of fire",
-      "ar": "خطر الحريق",
-      "es": "Peligro de incendio",
-      "fr": "Risque d'incendie",
-      "pl": "Niebezpieczeństwo pożaru",
-      "ru": "Опасность возникновения пожара",
-      "tr": "Yangın tehlikesi"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-011"
-    }
-  },
-  {
-    "id": "mow.DE-NI-STD-SE029B-20261203-129-002",
-    "version": 8,
-    "startDate": "2026-12-03T13:34:12+01:00",
-    "expiresDate": "2026-12-03T19:34:12+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Großbrand im Landkreis CLP in der Gemeinde Molbergen, in der Max Planc - Molbergen und Ermke",
-      "en": "Conflagration",
-      "ar": "حريق كبير",
-      "es": "Gran incendio",
-      "fr": "Incendie de grande ampleur",
-      "pl": "Pożar wielkopowierzchniowy",
-      "ru": "Крупный пожар",
-      "tr": "Büyük yangın"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-034"
+      "event": "BBK-EVC-010"
     }
   }
 ]
