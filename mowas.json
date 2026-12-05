@@ -147,15 +147,168 @@
     }
   },
   {
-    "id": "mow.DE-HE-HP-W196-20261205-001",
+    "id": "mow.DE-BW-RA-W025-20261205-001",
     "version": 8,
-    "startDate": "2026-12-05T07:18:12+01:00",
-    "expiresDate": "2026-12-05T13:18:11+01:00",
+    "startDate": "2026-12-05T11:06:40+01:00",
+    "expiresDate": "2026-12-05T17:06:39+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Brand im Groß-Rohrheim - Groß-Rohrheim",
+      "de": "Entwarnung: Sierenprobe - Durmersheim",
+      "en": "Test alert",
+      "ar": "تحذير تجريبي",
+      "es": "Advertencia de prueba",
+      "fr": "Alarme d'essai",
+      "pl": "Ostrzeżenie próbne",
+      "ru": "Учебная тревога",
+      "tr": "Deneme uyarısı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-050"
+    }
+  },
+  {
+    "id": "mow.DE-TH-UH-W116-20261205-001",
+    "version": 8,
+    "startDate": "2026-12-05T11:13:16+01:00",
+    "expiresDate": "2026-12-05T17:13:15+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Funktionsüberprüfung der Sirenen und Funkmeldeempfänger im Unstrut-Hai - Unstrut-Hainich-Kreis",
+      "en": "Test alert",
+      "ar": "تحذير تجريبي",
+      "es": "Advertencia de prueba",
+      "fr": "Alarme d'essai",
+      "pl": "Ostrzeżenie próbne",
+      "ru": "Учебная тревога",
+      "tr": "Deneme uyarısı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-050"
+    }
+  },
+  {
+    "id": "mow.DE-BW-RA-W025-20261205-003",
+    "version": 8,
+    "startDate": "2026-12-05T12:05:55+01:00",
+    "expiresDate": "2026-12-05T18:05:55+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Probealarm Sirenen - Loffenau",
+      "en": "Siren test",
+      "ar": "تجربة صفارة الإنذار",
+      "es": "Prueba de sirena",
+      "fr": "Test des sirènes",
+      "pl": "Test syren",
+      "ru": "Проверка средств оповещения",
+      "tr": "Siren testi"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-060"
+    }
+  },
+  {
+    "id": "mow.DE-NW-LEV-SE046-20261205-46-001",
+    "version": 8,
+    "startDate": "2026-12-05T12:15:10+01:00",
+    "expiresDate": "2026-12-05T18:15:10+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Regionaler Warntag - Leverkusen",
+      "en": "Test alert",
+      "ar": "تحذير تجريبي",
+      "es": "Advertencia de prueba",
+      "fr": "Alarme d'essai",
+      "pl": "Ostrzeżenie próbne",
+      "ru": "Учебная тревога",
+      "tr": "Deneme uyarısı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-050"
+    }
+  },
+  {
+    "id": "mow.DE-NW-K-SE031-20261205-31-001",
+    "version": 8,
+    "startDate": "2026-12-05T12:20:11+01:00",
+    "expiresDate": "2026-12-05T18:20:11+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Probealarm - Stadgebiet Köln",
+      "en": "Siren test",
+      "ar": "تجربة صفارة الإنذار",
+      "es": "Prueba de sirena",
+      "fr": "Test des sirènes",
+      "pl": "Test syren",
+      "ru": "Проверка средств оповещения",
+      "tr": "Siren testi"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-060"
+    }
+  },
+  {
+    "id": "mow.DE-NW-GL-SE063-20261205-63-002",
+    "version": 8,
+    "startDate": "2026-12-05T12:22:17+01:00",
+    "expiresDate": "2026-12-05T18:22:16+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Kreisweiter Warntag 05.12.2026- Probewarnung  TEST - Rheinisch-Bergischer Kreis",
+      "en": "Test alert",
+      "ar": "تحذير تجريبي",
+      "es": "Advertencia de prueba",
+      "fr": "Alarme d'essai",
+      "pl": "Ostrzeżenie próbne",
+      "ru": "Учебная тревога",
+      "tr": "Deneme uyarısı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-050"
+    }
+  },
+  {
+    "id": "mow.DE-BW-RA-W025-20261205-005",
+    "version": 8,
+    "startDate": "2026-12-05T16:08:25+01:00",
+    "expiresDate": "2026-12-05T22:08:24+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Rauchentwicklung - Stadtgebiet Baden-Baden",
+      "en": "Fumes",
+      "ar": "غازات حارقة",
+      "es": "Gases de combustión",
+      "fr": "Gaz de combustion",
+      "pl": "Gazy spalinowe",
+      "ru": "Газообразные продукты горения",
+      "tr": "Yanıcı gazlar"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-010"
+    }
+  },
+  {
+    "id": "mow.DE-NW-MK-SE095-20261205-95-000",
+    "version": 8,
+    "startDate": "2026-12-05T16:55:53+01:00",
+    "severity": "Extreme",
+    "urgency": "Immediate",
+    "type": "Alert",
+    "i18nTitle": {
+      "de": "Rauchgase in Altena - Altena",
       "en": "Fumes",
       "ar": "غازات حارقة",
       "es": "Gases de combustión",
