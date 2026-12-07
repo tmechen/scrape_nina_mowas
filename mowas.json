@@ -147,57 +147,15 @@
     }
   },
   {
-    "id": "mow.DE-NW-UN-SE068-20261206-68-002",
+    "id": "mow.DE-HE-LDK-W187-20261207-001",
     "version": 8,
-    "startDate": "2026-12-06T21:33:13+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Update",
-    "i18nTitle": {
-      "de": "Rauchgase in [Fröndenberg] - Fröndenberg Ostbüren Frömern",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-010"
-    }
-  },
-  {
-    "id": "mow.DE-SH-OD-SE105-20261206-105-001",
-    "version": 8,
-    "startDate": "2026-12-06T21:54:10+01:00",
-    "expiresDate": "2026-12-07T03:54:09+01:00",
+    "startDate": "2026-12-07T08:47:51+01:00",
+    "expiresDate": "2026-12-07T14:47:50+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Feuerwehreinsatz - Großensee",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-010"
-    }
-  },
-  {
-    "id": "mow.DE-HE-LDK-W187-20261206-003",
-    "version": 8,
-    "startDate": "2026-12-07T00:26:36+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Update",
-    "i18nTitle": {
-      "de": "Großbrand mit Gefahr durch Rauchgase - Dillenburg und Umgebung",
+      "de": "Entwarnung: Großbrand mit Gefahr durch Rauchgase - Dillenburg und Umgebung",
       "en": "Conflagration",
       "ar": "حريق كبير",
       "es": "Gran incendio",
@@ -208,27 +166,6 @@
     },
     "transKeys": {
       "event": "BBK-EVC-034"
-    }
-  },
-  {
-    "id": "mow.DE-NW-MI-SE073-20261207-73-000",
-    "version": 8,
-    "startDate": "2026-12-07T01:10:31+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Geruchsbelästigung durch Feuer auf dem Entsorgungsbetrieb EMIL (Pohlsche Heide) - Hille und nordöstliche Umgebung",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-030"
     }
   }
 ]
