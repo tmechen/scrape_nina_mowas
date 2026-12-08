@@ -105,59 +105,58 @@
     }
   },
   {
-    "id": "mow.DE-SL-SB-W054-20261208-001",
+    "id": "mow.DE-NW-WES-SE097-20261208-97-001",
     "version": 8,
-    "startDate": "2026-12-08T10:12:21+01:00",
-    "expiresDate": "2026-12-08T16:12:21+01:00",
+    "startDate": "2026-12-08T18:00:04+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
-    "type": "Cancel",
+    "type": "Update",
     "i18nTitle": {
-      "de": "Entwarnung: Test einer neuen Sirene - Karlsbrunn - Gemeinde Großrosseln",
-      "en": "Siren test",
-      "ar": "تجربة صفارة الإنذار",
-      "es": "Prueba de sirena",
-      "fr": "Test des sirènes",
-      "pl": "Test syren",
-      "ru": "Проверка средств оповещения",
-      "tr": "Siren testi"
+      "de": "Kampfmittelfund in Moers - Stadt Moers und Neukirchen-Vluyn",
+      "en": "Second World War bomb",
+      "ar": "قنبلة من الحرب العالمية",
+      "es": "Bomba de guerra mundial",
+      "fr": "Bombe de guerre mondiale",
+      "pl": "Bomba z czasów II wojny światowej",
+      "ru": "Снаряд времен Второй мировой войны",
+      "tr": "Dünya savaşı bombası"
     },
     "transKeys": {
-      "event": "BBK-EVC-060"
+      "event": "BBK-EVC-079"
     }
   },
   {
-    "id": "mow.DE-BY-LA-W144-20261208-001",
+    "id": "mow.DE-NW-RE-SE078-20261208-78-001",
     "version": 8,
-    "startDate": "2026-12-08T11:01:16+01:00",
-    "expiresDate": "2026-12-08T17:01:15+01:00",
+    "startDate": "2026-12-08T19:48:12+01:00",
+    "expiresDate": "2026-12-09T01:48:12+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Containerbrand in Wörth an der Isar - Wörth an der Isar",
-      "en": "Odour nuisance",
-      "ar": "انزعاج من الروائح الكريهة",
-      "es": "Molestia por malos olores",
-      "fr": "Nuisance olfactive",
-      "pl": "Uciążliwy zapach",
-      "ru": "Неприятные запахи",
-      "tr": "Koku rahatsızlığı"
+      "de": "Entwarnung: 1.2 Weltkriegsbombe - Stadt Datteln, Möllerskamp 16",
+      "en": "Second World War bomb",
+      "ar": "قنبلة من الحرب العالمية",
+      "es": "Bomba de guerra mundial",
+      "fr": "Bombe de guerre mondiale",
+      "pl": "Bomba z czasów II wojny światowej",
+      "ru": "Снаряд времен Второй мировой войны",
+      "tr": "Dünya savaşı bombası"
     },
     "transKeys": {
-      "event": "BBK-EVC-030"
+      "event": "BBK-EVC-079"
     }
   },
   {
-    "id": "mow.DE-SH-EH-SE028-20261208-28-001",
+    "id": "mow.DE-RP-LD-SE117-20261208-121-001",
     "version": 8,
-    "startDate": "2026-12-08T12:34:07+01:00",
-    "expiresDate": "2026-12-08T18:34:06+01:00",
+    "startDate": "2026-12-08T22:25:11+01:00",
+    "expiresDate": "2026-12-09T04:25:10+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Feuerwehreinsatz - Groß-Offenseth-Aspern",
+      "de": "Entwarnung: Brandeinsatz - Es geht keine Gefahr für die Bevölkerung aus! - Sankt Martin",
       "en": "Conflagration",
       "ar": "حريق كبير",
       "es": "Gran incendio",
@@ -168,6 +167,28 @@
     },
     "transKeys": {
       "event": "BBK-EVC-034"
+    }
+  },
+  {
+    "id": "mow.DE-NW-ME-SE071-20261208-71-001",
+    "version": 8,
+    "startDate": "2026-12-08T23:10:27+01:00",
+    "expiresDate": "2026-12-09T05:10:26+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Brandereignis Ratingen West - Ratingen West",
+      "en": "Odour nuisance",
+      "ar": "انزعاج من الروائح الكريهة",
+      "es": "Molestia por malos olores",
+      "fr": "Nuisance olfactive",
+      "pl": "Uciążliwy zapach",
+      "ru": "Неприятные запахи",
+      "tr": "Koku rahatsızlığı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-030"
     }
   }
 ]
