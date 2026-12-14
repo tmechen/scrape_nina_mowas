@@ -40,27 +40,5 @@
     "transKeys": {
       "event": "BBK-EVC-069"
     }
-  },
-  {
-    "id": "mow.DE-SH-OD-SE105-20261213-105-001",
-    "version": 8,
-    "startDate": "2026-12-13T16:20:12+01:00",
-    "expiresDate": "2026-12-13T22:20:11+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Allgemeiner Schadensfall - Gemeinde Timmendorfer Strand",
-      "en": "Snowfall",
-      "ar": "سقوط الجليد",
-      "es": "Nevada",
-      "fr": "Chute de neige",
-      "pl": "Opady śniegu",
-      "ru": "Снегопад",
-      "tr": "Kar düşmesi"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-057"
-    }
   }
 ]
