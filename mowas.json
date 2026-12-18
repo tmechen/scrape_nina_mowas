@@ -42,25 +42,46 @@
     }
   },
   {
-    "id": "mow.DE-SH-OD-SE105-20261217-105-001",
+    "id": "mow.DE-NW-MI-SE073-20261218-73-001",
     "version": 8,
-    "startDate": "2026-12-17T21:20:04+01:00",
-    "expiresDate": "2026-12-18T03:20:03+01:00",
+    "startDate": "2026-12-18T07:44:42+01:00",
+    "expiresDate": "2026-12-18T13:44:41+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Feuerwehreinsatz - Scharbeutz",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
+      "de": "Entwarnung: Geruchsbelästigung durch Brandrauch - Petershagen",
+      "en": "Odour nuisance",
+      "ar": "انزعاج من الروائح الكريهة",
+      "es": "Molestia por malos olores",
+      "fr": "Nuisance olfactive",
+      "pl": "Uciążliwy zapach",
+      "ru": "Неприятные запахи",
+      "tr": "Koku rahatsızlığı"
     },
     "transKeys": {
-      "event": "BBK-EVC-010"
+      "event": "BBK-EVC-030"
+    }
+  },
+  {
+    "id": "mow.DE-ST-MSH-W058-20261218-001",
+    "version": 8,
+    "startDate": "2026-12-18T07:45:23+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Alert",
+    "i18nTitle": {
+      "de": "Ausfall der Rufnummer 03464 19222 (Qualifizierter Krankentransport) - Landkreis Mansfeld-Südharz",
+      "en": "Telephone line outage",
+      "ar": "انقطاع خطوط الهاتف",
+      "es": "Fallo de la línea telefónica",
+      "fr": "Défaillance de la ligne téléphonique",
+      "pl": "Awaria linii telefonicznej",
+      "ru": "Отказ линии телефонной сети",
+      "tr": "Telefon hattı arızası"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-006"
     }
   }
 ]
