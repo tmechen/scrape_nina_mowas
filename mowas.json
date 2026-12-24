@@ -63,15 +63,36 @@
     }
   },
   {
-    "id": "mow.DE-SN-L-W093-20261223-001",
+    "id": "mow.DE-NW-ST-SE032-20261224-165-001",
     "version": 8,
-    "startDate": "2026-12-23T21:05:02+01:00",
-    "expiresDate": "2026-12-24T03:05:02+01:00",
+    "startDate": "2026-12-24T02:06:07+01:00",
+    "expiresDate": "2026-12-24T08:06:07+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Rauchentwicklung durch Brand - Ortslage Borsdorf",
+      "de": "Entwarnung: Rauch.- und Geruchsbelästigung durch Brandereignis in Metelen Kreis St - Stadt Metelen Kreis Steinfurt",
+      "en": "Odour nuisance",
+      "ar": "انزعاج من الروائح الكريهة",
+      "es": "Molestia por malos olores",
+      "fr": "Nuisance olfactive",
+      "pl": "Uciążliwy zapach",
+      "ru": "Неприятные запахи",
+      "tr": "Koku rahatsızlığı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-030"
+    }
+  },
+  {
+    "id": "mow.DE-SH-OD-SE105-20261224-105-000",
+    "version": 8,
+    "startDate": "2026-12-24T06:06:56+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Alert",
+    "i18nTitle": {
+      "de": "Feuerwehreinsatz - Todendorf",
       "en": "Fumes",
       "ar": "غازات حارقة",
       "es": "Gases de combustión",
