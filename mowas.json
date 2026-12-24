@@ -42,59 +42,14 @@
     }
   },
   {
-    "id": "mow.DE-BY-BT-SE140-20261224-169-001",
+    "id": "mow.DE-NW-DN-SE054-20261224-54-000",
     "version": 8,
-    "startDate": "2026-12-24T10:31:17+01:00",
-    "expiresDate": "2026-12-24T16:31:17+01:00",
+    "startDate": "2026-12-24T16:07:47+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
-    "type": "Cancel",
+    "type": "Alert",
     "i18nTitle": {
-      "de": "Entwarnung: Brandereignis mit starker Rauchentwicklung - Weidenberg",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-010"
-    }
-  },
-  {
-    "id": "mow.DE-SN-HY-SE048-20261224-122-000",
-    "version": 8,
-    "startDate": "2026-12-24T13:00:15+01:00",
-    "expiresDate": "2026-12-24T19:00:14+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Großbrand im landwirtschaftlichem Betrieb - Döbeln / OT Leschen",
-      "en": "Conflagration",
-      "ar": "حريق كبير",
-      "es": "Gran incendio",
-      "fr": "Incendie de grande ampleur",
-      "pl": "Pożar wielkopowierzchniowy",
-      "ru": "Крупный пожар",
-      "tr": "Büyük yangın"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-034"
-    }
-  },
-  {
-    "id": "mow.DE-SH-OD-SE105-20261224-105-001",
-    "version": 8,
-    "startDate": "2026-12-24T13:22:03+01:00",
-    "expiresDate": "2026-12-24T19:22:03+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Cancel",
-    "i18nTitle": {
-      "de": "Entwarnung: Feuerwehreinsatz - Todendorf",
+      "de": "Geruchsbelästigung in Stadt Jülich / Lich-Steinstraß - Stadt Jülich",
       "en": "Fumes",
       "ar": "غازات حارقة",
       "es": "Gases de combustión",
