@@ -42,14 +42,15 @@
     }
   },
   {
-    "id": "mow.DE-SH-OD-SE105-20261227-105-000",
+    "id": "mow.DE-BY-SC-SE150-20261227-175-001",
     "version": 8,
-    "startDate": "2026-12-27T04:12:52+01:00",
+    "startDate": "2026-12-27T13:46:35+01:00",
+    "expiresDate": "2026-12-27T19:46:35+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
-    "type": "Alert",
+    "type": "Cancel",
     "i18nTitle": {
-      "de": "Feuerwehreinsatz - Eutin, Plöner Straße",
+      "de": "Entwarnung: Rauchgase ziehen ins Stadtgebiet Schwabach - Stadt Schwabach",
       "en": "Fumes",
       "ar": "غازات حارقة",
       "es": "Gases de combustión",
@@ -63,25 +64,25 @@
     }
   },
   {
-    "id": "mow.DE-NI-OS-W100-20261227-000",
+    "id": "mow.DE-NI-STD-SE029-20261227-29-001",
     "version": 8,
-    "startDate": "2026-12-27T05:54:36+01:00",
-    "expiresDate": "2026-12-27T11:54:35+01:00",
-    "severity": "Minor",
+    "startDate": "2026-12-27T16:46:45+01:00",
+    "expiresDate": "2026-12-27T22:46:45+01:00",
+    "severity": "Severe",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Großbrand (Stufe 1) - Stadt Osnabrück",
-      "en": "Conflagration",
-      "ar": "حريق كبير",
-      "es": "Gran incendio",
-      "fr": "Incendie de grande ampleur",
-      "pl": "Pożar wielkopowierzchniowy",
-      "ru": "Крупный пожар",
-      "tr": "Büyük yangın"
+      "de": "Entwarnung: Kampfmittelfund und Sprengung - Kirchdorf, Kuppendorf",
+      "en": "Second World War bomb",
+      "ar": "قنبلة من الحرب العالمية",
+      "es": "Bomba de guerra mundial",
+      "fr": "Bombe de guerre mondiale",
+      "pl": "Bomba z czasów II wojny światowej",
+      "ru": "Снаряд времен Второй мировой войны",
+      "tr": "Dünya savaşı bombası"
     },
     "transKeys": {
-      "event": "BBK-EVC-034"
+      "event": "BBK-EVC-079"
     }
   }
 ]
