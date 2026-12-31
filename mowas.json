@@ -42,78 +42,15 @@
     }
   },
   {
-    "id": "mow.DE-TH-GT-W112-20261230-000",
+    "id": "mow.DE-TH-GT-W112-20261231-000",
     "version": 8,
-    "startDate": "2026-12-30T16:41:20+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Rauchentwicklung - Neudietendorf",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-010"
-    }
-  },
-  {
-    "id": "mow.DE-NW-MH-SE065-20261230-65-001",
-    "version": 8,
-    "startDate": "2026-12-30T21:40:20+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Update",
-    "i18nTitle": {
-      "de": "Rauchgase in Mülheim an der Ruhr - Mülheim an der Ruhr",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-010"
-    }
-  },
-  {
-    "id": "mow.DE-NW-E-SE052-20261230-52-000",
-    "version": 8,
-    "startDate": "2026-12-30T22:28:14+01:00",
-    "severity": "Minor",
-    "urgency": "Immediate",
-    "type": "Alert",
-    "i18nTitle": {
-      "de": "Rauchgase (Essen- Schönebeck, Altendorf, Borbeck, Frohnhausen) - Essen",
-      "en": "Fumes",
-      "ar": "غازات حارقة",
-      "es": "Gases de combustión",
-      "fr": "Gaz de combustion",
-      "pl": "Gazy spalinowe",
-      "ru": "Газообразные продукты горения",
-      "tr": "Yanıcı gazlar"
-    },
-    "transKeys": {
-      "event": "BBK-EVC-010"
-    }
-  },
-  {
-    "id": "mow.DE-NI-OS-W100-20261231-000",
-    "version": 8,
-    "startDate": "2026-12-31T01:02:31+01:00",
-    "expiresDate": "2026-12-31T07:02:31+01:00",
+    "startDate": "2026-12-31T08:25:56+01:00",
+    "expiresDate": "2026-12-31T14:25:55+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
     "type": "Cancel",
     "i18nTitle": {
-      "de": "Entwarnung: Warnung vor Brandgasen - Osnabrück Dodesheide",
+      "de": "Entwarnung: Rauchentwicklung - Neudietendorf",
       "en": "Fumes",
       "ar": "غازات حارقة",
       "es": "Gases de combustión",
@@ -127,14 +64,15 @@
     }
   },
   {
-    "id": "mow.DE-HE-HP-W196-20261231-000",
+    "id": "mow.DE-NW-MH-SE065-20261231-65-000",
     "version": 8,
-    "startDate": "2026-12-31T02:49:00+01:00",
+    "startDate": "2026-12-31T09:06:14+01:00",
+    "expiresDate": "2026-12-31T15:06:14+01:00",
     "severity": "Minor",
     "urgency": "Immediate",
-    "type": "Alert",
+    "type": "Cancel",
     "i18nTitle": {
-      "de": "Rauchentwicklung aufgrund Brandereignis - Lampertheim / Hofheim",
+      "de": "Entwarnung: Rauchgase in Mülheim an der Ruhr - Mülheim an der Ruhr",
       "en": "Fumes",
       "ar": "غازات حارقة",
       "es": "Gases de combustión",
@@ -148,24 +86,47 @@
     }
   },
   {
-    "id": "mow.DE-NI-STD-SE029-20261231-29-000",
+    "id": "mow.DE-NW-E-SE052-20261231-52-000",
     "version": 8,
-    "startDate": "2026-12-31T03:21:48+01:00",
-    "severity": "Severe",
+    "startDate": "2026-12-31T09:17:07+01:00",
+    "expiresDate": "2026-12-31T15:17:07+01:00",
+    "severity": "Minor",
     "urgency": "Immediate",
-    "type": "Alert",
+    "type": "Cancel",
     "i18nTitle": {
-      "de": "Großbrand - Starke Rauchentwicklung - Bad Harzburg",
-      "en": "Conflagration",
-      "ar": "حريق كبير",
-      "es": "Gran incendio",
-      "fr": "Incendie de grande ampleur",
-      "pl": "Pożar wielkopowierzchniowy",
-      "ru": "Крупный пожар",
-      "tr": "Büyük yangın"
+      "de": "Entwarnung: Rauchgase (Essen- Schönebeck, Altendorf, Borbeck, Frohnhausen) - Essen",
+      "en": "Fumes",
+      "ar": "غازات حارقة",
+      "es": "Gases de combustión",
+      "fr": "Gaz de combustion",
+      "pl": "Gazy spalinowe",
+      "ru": "Газообразные продукты горения",
+      "tr": "Yanıcı gazlar"
     },
     "transKeys": {
-      "event": "BBK-EVC-034"
+      "event": "BBK-EVC-010"
+    }
+  },
+  {
+    "id": "mow.DE-NW-GE-SE064-20261231-64-001",
+    "version": 8,
+    "startDate": "2026-12-31T11:25:18+01:00",
+    "expiresDate": "2026-12-31T17:25:18+01:00",
+    "severity": "Minor",
+    "urgency": "Immediate",
+    "type": "Cancel",
+    "i18nTitle": {
+      "de": "Entwarnung: Geruchsbelästigung in Gelsenkirchen Schalke-Nord - Gelsenkirchen",
+      "en": "Odour nuisance",
+      "ar": "انزعاج من الروائح الكريهة",
+      "es": "Molestia por malos olores",
+      "fr": "Nuisance olfactive",
+      "pl": "Uciążliwy zapach",
+      "ru": "Неприятные запахи",
+      "tr": "Koku rahatsızlığı"
+    },
+    "transKeys": {
+      "event": "BBK-EVC-030"
     }
   }
 ]
